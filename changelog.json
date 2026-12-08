@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.11.2",
+  "date": "2026-12-08",
+  "notes": "Design's timeline zooms and scrolls: it opens on about 20 minutes, with a scroll bar, a ruler of timecodes and \u2212 / + to zoom (or Ctrl and the wheel); arrow keys nudge the playhead. Splash page marks show on the timeline again. A thin border around the window.",
+  "size": 19867469,
+  "sha256": "6ce22932212abbd72e78d84bfc071cdfc35189749f93c9fe6bab31acf455ee6d"
+ },
+ {
   "version": "0.11.1",
   "date": "2026-11-24",
   "notes": "Settings now has a Credits section: Inkreel is by Luis Martinez and Israel Gutierrez.",
